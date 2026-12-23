@@ -1,0 +1,10 @@
+{
+  "photos": [
+    {"name": "hill", "master": "hill", "ratio": "2688:831", "width": 2600, "widths": [1200, 1800, 2600], "quality": 60},
+    {"name": "ridges", "master": "ridges-g", "ratio": "4:3", "width": 2300, "widths": [1100, 1700, 2300], "quality": 56},
+    {"name": "ridges-tall", "master": "ridges-tall-g", "ratio": "1520:2688", "width": 1200, "widths": [600, 900, 1200], "quality": 52},
+    {"name": "table", "master": "table-g", "ratio": "3:2", "width": 2040, "widths": [1000, 1500, 2040], "quality": 56},
+    {"name": "wall", "master": "wall-g", "ratio": "4:5", "width": 1700, "widths": [700, 1150, 1700], "quality": 52},
+    {"name": "window", "master": "window-g", "ratio": "4:5", "width": 1700, "widths": [700, 1150, 1700], "quality": 54}
+  ]
+}

@@ -1,0 +1,70 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --paper: #ece9f2; /* first light: the sky and the reading pages */
+  --raised: #f7f5fa;
+  --ink: #2c1a3b; /* aubergine: ink, type, the foot of the hill */
+  --soft: #43324f; /* reading text */
+  --muted: #655671; /* small text: 5.5:1 on --paper */
+  --line: #cfc8da;
+  --dark: #2c1a3b;
+  --on-dark: #f1edf6;
+  --on-dark-muted: #c6b9d1;
+  --rose: #d9a7a0; /* dusk rose: what we don't do */
+  --danger: #a3233c;
+
+  --accent: #a9e3c4;
+  --on-accent: #2c1a3b;
+  --accent-ink: #2e6a4c;
+  --accent-light: #a9e3c4;
+
+  /* Type */
+  --font-display: 'Petrona Variable', 'Iowan Old Style', Georgia, serif;
+  --font-text: 'Geologica Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #83758f; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--ink);
+  --bk-head-ink: var(--on-dark);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--raised);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: var(--bk-line);
+  --bk-veil: rgb(30 16 42 / 0.55);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: -0.015em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 0.75rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The Live Demo’s floating bar: the first screen ends above it. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
