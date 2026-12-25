@@ -441,3 +441,27 @@ h2 { font-size: clamp(2.6rem, 5.4vw, 5rem); }
   .sheet .summary__row { border-top-color: transparent; padding-block: 0.35rem; }
 }
 @media (max-width: 899px) { .sheet .summary__list { font-size: 1rem; } }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .site-header .wordmark {
+    flex-shrink: 1000;
+    min-width: min-content;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .site-footer__name {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* The header floats over the hero: when the name makes it taller, the page moves down by the same amount. */
+@media (max-width: 767.98px) {
+  .site-header {
+    position: sticky;
+    margin-bottom: -3.95rem;
+  }
+}
